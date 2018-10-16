@@ -1,3 +1,8 @@
+
+<head>
+<title>#Area Section</title>
+</head>
+
 <body background="Lavender_Design37.gif" bgcolor="#FFFFFF">
 
 <p align="center"><font size="4"><b>#AREA SECTION</b></font></p>
@@ -69,4 +74,3 @@ to assign HP and DAMDICE values to Mobs</u></strong></a><font
 color="#000000"><strong><u></u></strong></font></p>
 </body>
 </html>
-```
