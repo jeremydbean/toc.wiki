@@ -1,8 +1,13 @@
 
+<meta http-equiv="Content-Type"
+content="text/html; charset=iso-8859-1">
+<meta name="GENERATOR" content="Microsoft FrontPage 2.0">
+<title>#Helps Section</title>
+</head>
 
 <body background="Lavender_Design37.gif" bgcolor="#FFFFFF">
 
-**<p align="center"><font size="5">#HELPS SECTION</font></p>**
+**# <p align="center"><font size="5">#HELPS SECTION</font></p>**
 
 <p><font size="3">This section is rarely used. It is simply for
 placing keywords and a help section about your area for
@@ -76,4 +81,3 @@ to assign HP and DAMDICE values to Mobs</u></strong></a><font
 color="#000000"><strong><u></u></strong></font></p>
 </body>
 </html>
-```
