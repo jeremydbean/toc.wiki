@@ -1,7 +1,4 @@
 
-
-<p align="center"><font size="6">#RESETS SECTION</font></p>
-
 <p><font size="3">This is the section that installs all the
 mobiles in their various locations, equips the mobiles, locks and
 closes any necessary doors, randomizes any random room exits, and
