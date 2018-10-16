@@ -1,4 +1,4 @@
-<center>**# #HELPS SECTION**</center>
+
 
 <p><font size="3">This section is rarely used. It is simply for
 placing keywords and a help section about your area for
