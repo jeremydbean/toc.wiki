@@ -1,9 +1,4 @@
 
-
-<body background="Lavender_Design37.gif" bgcolor="#FFFFFF">
-
-# **<p align="center"><font size="4"><b>#AREA SECTION</b></font></p>**
-
 <p><font size="3">This is the easiest section to do. The format
 is as follows:</font></p>
 
