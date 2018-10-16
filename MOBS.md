@@ -1,8 +1,4 @@
 
-<body background="Lavender_Design37.gif" bgcolor="#FFFFFF">
-
-# **<p align="center"><font size="5">#MOBILES SECTION</font></p>**
-
 <p align="left"><font size="3"><strong><u>Definitions</u></strong></font></p>
 
 <table border="2">
