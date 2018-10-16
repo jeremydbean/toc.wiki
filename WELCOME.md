@@ -1,4 +1,4 @@
-Welcome to the ToC Building Documents Wiki.
+Welcome to the ToC Building Documents Guide.
 
 
 
