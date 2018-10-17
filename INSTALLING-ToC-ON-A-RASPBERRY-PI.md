@@ -33,7 +33,8 @@ Open terminal<br> <br>
 `cd src` <br>
 `rm *.o` <br>
 `make` <br>
-`cp merc ../aabove./merc 9000 &` <br>
+`cp merc ../area` <br>
+`./merc 9000 &` <br>
    - NOTE: Don't forget the  **&** at the end of the command above, or the MUD will shut down if you log off! <p><p>
 
 
