@@ -38,6 +38,9 @@ Open terminal and do the following:
 
 * open a new terminal window
 > * telnet localhost 9000
+> * Level 70 IMP login is:
+>     * login: Pimmortal
+>     * password: toc8131010
 
 
 ## WAYS TO MAKE MUD OPEN EASILY:
