@@ -67,7 +67,7 @@ Simply type **./merc 9000 &** (or, hit the "Up" key and it's usually the last co
 * The MUD looks something like: 
 
 
-<table border="2" cellpadding="0">
+<table border="1" cellpadding="0">
     <tr>
         <td><font size="2"><b><u>USER</u></b><b> </b></font></td>
         <td><font size="2"><b><u>PID</u></b><b> </b></font></td>
@@ -90,7 +90,7 @@ Simply type **./merc 9000 &** (or, hit the "Up" key and it's usually the last co
         <td><font size="2">pts/0</font></td>
         <td><font size="2">S</font></td>
         <td><font size="2">11:21</font></td>
-        <td><font size="2">)0:02</font></td>
+        <td><font size="2">0:02</font></td>
         <td><font size="2">./merc 9000</font></td>
     </tr>
 </table><p>
