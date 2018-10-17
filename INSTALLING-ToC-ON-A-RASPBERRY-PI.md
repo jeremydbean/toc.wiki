@@ -55,7 +55,11 @@ Simply type ./merc 9000 & (or, hit the "Up" key and it's usually the last comman
 OTHER COMMANDS:
 
 * ps ux : views all running processes. First number listed after pi is the 'Process ID' last line is the description. 
-* The MUD looks something like: > pi        #####  0.7  1.0  12528 10024 pts/0    S    11:21   0:02 ./merc 9000
-     * If you need to force kill the MUD, type 'ps ux' 
-     * Find the process ID (the #### number in the example) for > './merc 9000'
+* The MUD looks something like: 
+***
+USER       PID   %CPU %MEM  VSZ  RSS    TTY    STAT  START   TIME   COMMAND <br>
+pi         #####  0.7  1.0  12528 10024 pts/0    S    11:21   0:02 ./merc 9000<br>
+***
+* If you need to force kill the MUD, type 'ps ux' 
+* Find the process ID (the #### number in the example) for > './merc 9000'
      * Type > 'kill #####'
