@@ -21,6 +21,7 @@ Open terminal and do the following:
 
 ## STARTING THE MUD:
 
+> - cd ~
 > - sudo chown -R pi:pi ToC
 > - sudo chmod -R 755 ToC
 > - cd ToC
@@ -30,6 +31,7 @@ Open terminal and do the following:
 > - cp merc ../area
 > - cd ../area
 > - ./merc 9000 &
+>      - [Don't forget the & above, or the MUD will shut down if you log off)
 
 
 ## TESTING THE MUD:
