@@ -36,7 +36,8 @@ Open terminal and do the following:
 
 ## TESTING THE MUD:
 
-> telnet localhost 9000
+* open a new terminal window
+> * telnet localhost 9000
 
 
 ## WAYS TO MAKE MUD OPEN EASILY:
