@@ -11,8 +11,9 @@ Open terminal and do the following:
 ## COPYING OVER TOC FROM GITHUB:
 
 * Open terminal
-> - cd ~/
+> - cd ~
 > - sudo git clone http://www.github.com/jeremydbean/ToC.git
+> - cd ToC
 > - sudo git config credential.helper store
 > - sudo git pull [Login is your GitHub account: username is email.)
 * Should only be prompted once for login and password due to credential.helper
