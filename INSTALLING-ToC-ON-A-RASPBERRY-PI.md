@@ -24,14 +24,14 @@ Open terminal and do the following:
 
 ### STARTING THE MUD:
 
-> - cd ~**
-> - sudo chown -R pi:pi ToC**
-> - sudo chmod -R 755 ToC**
-> - cd ToC**
-> - cd src**
-> - rm *.o**
+> - cd ~
+> - sudo chown -R pi:pi ToC
+> - sudo chmod -R 755 ToC
+> - cd ToC
+> - cd src
+> - rm *.o
 > - make**
-> - cp merc ../aabove./merc 9000 &**
+> - cp merc ../aabove./merc 9000 &
 >      - [Don't forget the)**&** at the end of the command above, or the MUD will shut down if you log off]
 
 
