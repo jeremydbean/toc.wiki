@@ -1,70 +1,74 @@
 ### RASPBERRY PI PRE-INSTALL REQUIREMENTS:
 
-Open terminal and do the following:
-* sudo apt install csh
-* sudo apt-get install build-essential
-* sudo apt-get install telnet
-* sudo apt update
-* sudo apt upgrade
+Open terminal and do the following: <br> <br>
+`sudo apt install csh` <br>
+`sudo apt-get install build-essential` <br>
+`sudo apt-get install telnet` <br>
+`sudo apt update` <br>
+`sudo apt upgrade` <br>
 
 
 ### COPYING OVER TOC FROM GITHUB:
 
 * NOTE:  Before beginning, ToC is on a private Githib, you have to create a github.com account, and request from j@jeremybean.com access, or the login portion of the **git clone** command below will not work.
 
-* Open terminal
-> - cd ~
-> - sudo git clone http://www.github.com/jeremydbean/ToC.git**
-> - cd ToC**
-> - sudo git config credential.helper store**
-> - sudo git pull** [Login is your GitHub account: username is email.)
-* NOTE:  You should only be prompted once for login and password due to credential.helper.  After that, you can use all git commands without having to re-enter your Github credentials.
+Open terminal<br> <br>
+`cd ~` <br>
+`sudo git clone http://www.github.com/jeremydbean/ToC.git`<br>
+`cd ToC`<br>
+`sudo git config credential.helper store` <br>
+`sudo git pull` <br>
+* NOTES: 
+     - Login is your GitHub account: username is email.<br>
+     - You should only be prompted once for login and password due to credential.helper.  After that, you can use all git commands without having to re-enter your Github credentials.<p>
 
 
 
 ### STARTING THE MUD:
 
-> - cd ~
-> - sudo chown -R pi:pi ToC
-> - sudo chmod -R 755 ToC
-> - cd ToC
-> - cd src
-> - rm *.o
-> - make**
-> - cp merc ../aabove./merc 9000 &
->      - [Don't forget the)**&** at the end of the command above, or the MUD will shut down if you log off]
+`cd ~` <br>
+`sudo chown -R pi:pi ToC` <br>
+`sudo chmod -R 755 ToC` <br>
+`cd ToC` <br>
+`cd src` <br>
+`rm *.o` <br>
+`make` <br>
+`cp merc ../aabove./merc 9000 &` <br>
+   - NOTE: Don't forget the  **&** at the end of the command above, or the MUD will shut down if you log off! <p><p>
 
 
 ### TESTING THE MUD:
 
-* open a new terminal window
-> * telnet localhost 9000
-> * Level 70 IMP login is:
->     * login: Pimmortal
->     * password: toc8131010
+Open a new terminal window <br>
+`telnet localhost 9000`
+
+* Level 70 IMP login is: <br>
+>     login: Pimmortal
+>     password: toc8131010
 
 
 ### WAYS TO MAKE MUD OPEN EASILY:
 
-> - sudo nano ~/.bashrc
+`sudo nano ~/.bashrc`
 * Scroll all the way to the bottom, hit enter a couple times, and add the following line:
-> - cd /home/pi/ToC/area
+`cd /home/pi/ToC/area`
 * Hit: Ctrl + X, Y, ENTER
 
 * Every time you open a terminal window, you will be in the areas directory.
-Simply type **./merc 9000 &** (or, hit the "Up" key and it's usually the last command used), and hit ENTER.
+Simply type **./merc 9000 &** (or, hit the "Up" key and it's usually the last command used), and hit ENTER.<p><p>
 
 
 
 ### OTHER COMMANDS:
 
-* ps ux : views all running processes. First number listed after pi is the 'Process ID' last line is the description. 
+* ps ux : views all running processes. First number listed after pi is the 'Process ID' last line is the description.<p> 
 
-* If you need to force kill the MUD,
-     * Type: 
-         > ps ux 
+* If you need to force kill the MUD,<br>
+     Type:<br> 
+`         ps ux`
+<p>
 
-* The MUD looks something like: 
+**The MUD looks something like:**
 
 
 <table border="1" cellpadding="0">
@@ -97,5 +101,5 @@ Simply type **./merc 9000 &** (or, hit the "Up" key and it's usually the last co
 
 * Find the **PID** (the 1652 number in the example) for **COMMAND**  "./merc 9000"
      * Type: 
-         > kill 1652
+         `kill 1652`
      * _NOTE: The PID will be different each time, so be sure to ps ux to ensure it's the MUD you kill._
