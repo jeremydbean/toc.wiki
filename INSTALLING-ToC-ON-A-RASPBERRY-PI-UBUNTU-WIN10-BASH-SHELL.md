@@ -1,4 +1,4 @@
-### RASPBERRY PI PRE-INSTALL REQUIREMENTS:
+### PRE-INSTALL APP REQUIREMENTS:
 
 Open terminal and do the following: <br> <br>
 `sudo apt install csh` <br>
