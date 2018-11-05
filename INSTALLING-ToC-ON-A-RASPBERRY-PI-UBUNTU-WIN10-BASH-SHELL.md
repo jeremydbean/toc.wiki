@@ -59,6 +59,11 @@ Open a new terminal window <br>
 * Every time you open a terminal window, you will be in the areas directory.
 Simply type **./merc 9000 &** (or, hit the "Up" key and it's usually the last command used), and hit ENTER.<p><p>
 
+NOTE: To both view the MUD log on the terminal, AND log to file, add the following command to the ~/.bashsrc file:
+
+cd area
+./merc 9000 2>&1 | tee -a ../log/logfile_$(date '+%Y-%m-%d-%H').txt
+
 
 
 ### OTHER COMMANDS:
