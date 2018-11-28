@@ -6,7 +6,7 @@ Open terminal (Ctrl + Alt + T) and do the following: <br> <br>
 `sudo apt install csh` <br>
 `sudo apt-get install build-essential` <br>
 `sudo apt-get install telnet` <br>
-'sudo apt-get install git' <br>
+`sudo apt-get install git` <br>
 
 
 
