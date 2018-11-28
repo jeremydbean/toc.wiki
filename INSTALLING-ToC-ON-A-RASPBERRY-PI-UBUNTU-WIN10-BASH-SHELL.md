@@ -1,11 +1,13 @@
 ### PRE-INSTALL APP REQUIREMENTS:
 
-Open terminal and do the following: <br> <br>
+Open terminal (Ctrl + Alt + T) and do the following: <br> <br>
+`sudo apt update` <br>
+`sudo apt upgrade` <br>
 `sudo apt install csh` <br>
 `sudo apt-get install build-essential` <br>
 `sudo apt-get install telnet` <br>
-`sudo apt update` <br>
-`sudo apt upgrade` <br>
+'sudo apt-get install git' <br>
+
 
 
 ### COPYING OVER TOC FROM GITHUB:
@@ -44,9 +46,6 @@ Open terminal<br> <br>
 Open a new terminal window <br>
 `telnet localhost 9000`
 
-* Level 70 IMP login is: <br>
->     login: Pimmortal
->     password: toc8131010
 
 
 ### WAYS TO MAKE MUD OPEN EASILY:
