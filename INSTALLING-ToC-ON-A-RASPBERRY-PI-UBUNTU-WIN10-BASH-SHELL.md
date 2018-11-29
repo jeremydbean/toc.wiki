@@ -3,6 +3,7 @@
 Open terminal (Ctrl + Alt + T) and do the following: <br> <br>
 `sudo apt update` <br>
 `sudo apt upgrade` <br>
+`sudo apt-get update` <br>
 `sudo apt install csh` <br>
 `sudo apt-get install build-essential` <br>
 `sudo apt-get install telnet` <br>
