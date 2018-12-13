@@ -2,12 +2,13 @@
 
 Open terminal (Ctrl + Alt + T) and do the following: <br> <br>
 `sudo apt update` <br>
-`sudo apt upgrade` <br>
-`sudo apt-get update` <br>
-`sudo apt install csh` <br>
-`sudo apt-get install build-essential` <br>
-`sudo apt-get install telnet` <br>
-`sudo apt-get install git` <br>
+`sudo apt upgrade -y` <br>
+`sudo apt-get update -y` <br>
+`sudo apt install csh -y` <br>
+`sudo apt-get install build-essential -y` <br>
+`sudo apt-get install telnet -y` <br>
+`sudo apt-get install git -y` <br>
+`sudo apt-get install lnav -y` <br>
 
 
 
@@ -17,8 +18,8 @@ Open terminal (Ctrl + Alt + T) and do the following: <br> <br>
 
 Open terminal<br> <br>
 `cd ~` <br>
-`sudo git clone http://www.github.com/jeremydbean/ToC.git`<br>
-`cd ToC`<br>
+`sudo git clone http://www.github.com/jeremydbean/toc.git`<br>
+`cd toc`<br>
 `sudo git config credential.helper store` <br>
 `sudo git pull` <br>
 * NOTES: 
@@ -30,9 +31,9 @@ Open terminal<br> <br>
 ### STARTING THE MUD:
 
 `cd ~` <br>
-`sudo chown -R pi:pi ToC` <br>
-`sudo chmod -R 755 ToC` <br>
-`cd ToC` <br>
+`sudo chown -R pi:pi toc` <br>
+`sudo chmod -R 755 toc` <br>
+`cd toc` <br>
 `cd src` <br>
 `rm *.o` <br>
 `make` <br>
