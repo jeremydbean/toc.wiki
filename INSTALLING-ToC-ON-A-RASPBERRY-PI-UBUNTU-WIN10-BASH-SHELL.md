@@ -31,7 +31,7 @@ Open terminal<br> <br>
 ### STARTING THE MUD:
 
 `cd ~` <br>
-`sudo chown -R pi:pi toc` <br>
+`sudo chown -R toc:toc toc` <br>
 `sudo chmod -R 755 toc` <br>
 `cd toc` <br>
 `cd src` <br>
