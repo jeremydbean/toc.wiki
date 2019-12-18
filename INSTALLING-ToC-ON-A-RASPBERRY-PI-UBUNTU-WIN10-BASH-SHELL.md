@@ -4,13 +4,13 @@ Open terminal (Ctrl + Alt + T) and do the following: <br> <br>
 `sudo apt update` <br>
 `sudo apt upgrade -y` <br>
 `sudo apt-get update -y` <br>
+sleep 3
 `sudo apt install csh -y` <br>
 `sudo apt-get install build-essential -y` <br>
 `sudo apt-get install telnet -y` <br>
 `sudo apt-get install git -y` <br>
 `sudo apt-get install lnav -y` <br>
-
-
+`sudo apt-get install libcurl4-openssl-dev -y` <br>
 
 ### COPYING OVER TOC FROM GITHUB:
 
