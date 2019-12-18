@@ -11,6 +11,7 @@ sleep 3
 `sudo apt-get install git -y` <br>
 `sudo apt-get install lnav -y` <br>
 `sudo apt-get install libcurl4-openssl-dev -y` <br>
+`sudo apt-get install libcurl4-dev -y` <br>
 
 ### COPYING OVER TOC FROM GITHUB:
 
