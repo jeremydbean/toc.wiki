@@ -31,7 +31,7 @@ Open terminal<br> <br>
 ### STARTING THE MUD:
 
 `cd ~` <br>
-`sudo chown -R  > *username:password* toc` <br>
+`sudo chown -R username:password toc` <br>
 `sudo chmod -R 755 toc` <br>
 `cd toc` <br>
 `cd src` <br>
