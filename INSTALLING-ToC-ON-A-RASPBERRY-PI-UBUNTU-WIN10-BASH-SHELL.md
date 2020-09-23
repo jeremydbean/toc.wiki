@@ -8,24 +8,19 @@ Open terminal (Ctrl + Alt + T) and do the following: <br> <br>
 
 ### COPYING OVER TOC FROM GITHUB:
 
-* NOTE:  Before beginning, ToC is on a private Githib, you have to create a github.com account, and request from j@jeremybean.com access, or the login portion of the **git clone** command below will not work.
-
 Open terminal<br> <br>
 `cd ~` <br>
 `sudo git clone http://www.github.com/jeremydbean/toc.git`<br>
 `cd toc`<br>
-`sudo git config credential.helper store` <br>
 `sudo git pull` <br>
-* NOTES: 
-     - Login is your GitHub account: username is email.<br>
-     - You should only be prompted once for login and password due to credential.helper.  After that, you can use all git commands without having to re-enter your Github credentials.<p>
 
 
 
 ### STARTING THE MUD:
+_Note: This is assuming you have the username toc as your login.  If not, change the "toc:toc" in the command below to whatever your username is._
 
 `cd ~` <br>
-`sudo chown -R username:password toc` <br>
+`sudo chown -R toc:toc toc` <br>
 `sudo chmod -R 755 toc` <br>
 `cd toc` <br>
 `cd src` <br>
