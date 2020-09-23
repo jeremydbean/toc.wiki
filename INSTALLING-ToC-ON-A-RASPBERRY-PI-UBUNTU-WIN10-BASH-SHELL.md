@@ -1,10 +1,10 @@
 ### PRE-INSTALL APP REQUIREMENTS:
 
 Open terminal (Ctrl + Alt + T) and do the following: <br> <br>
-> `sudo apt update` <br>
-> `sudo apt upgrade` <br>
-> `sudo apt-get update` <br>
-> `sudo apt install csh build-essential telnet git lnav libcurl4-openssl-dev libcurl4-dev' <br>
+> sudo apt update <br>
+> sudo apt upgrade <br>
+> sudo apt-get update <br>
+> sudo apt install csh build-essential telnet git lnav libcurl4-openssl-dev <br>
 
 ### COPYING OVER TOC FROM GITHUB:
 
