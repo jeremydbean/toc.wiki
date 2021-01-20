@@ -1,3 +1,5 @@
+**NOTE: HIGHLY recommend using Ubuntu 18.04 LTS - it seems to be the build that works the best for this.**
+
 ### PRE-INSTALL APP REQUIREMENTS:
 
 Open terminal (Ctrl + Alt + T) and do the following: <br> <br>
