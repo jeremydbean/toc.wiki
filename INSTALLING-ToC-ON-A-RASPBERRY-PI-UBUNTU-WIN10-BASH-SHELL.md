@@ -31,7 +31,7 @@ _Note: This is assuming you have the username toc as your login.  If not, change
 `cp merc ../area` <br>
 `cd ../area` <br>
 `./merc 9000 &` <br>
-   - NOTE: Don't forget the  **&** at the end of the command above, or the MUD will shut down if you log off!  If it still closes out when you log off/disconnect from the host - try using 'nohup ./merc 9000 &'<p><p>
+   - NOTE: Don't forget the  **&** at the end of the command above, or the MUD will shut down if you log off!  If it still closes out when you log off/disconnect from the host - try using `nohup ./merc 9000 &`<p><p>
 
 
 ### TESTING THE MUD:
