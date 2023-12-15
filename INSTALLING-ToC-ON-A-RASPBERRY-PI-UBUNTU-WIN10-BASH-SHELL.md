@@ -101,3 +101,5 @@ cd area
      * Type: 
          `kill 1652`
      * _NOTE: The PID will be different each time, so be sure to ps ux to ensure it's the MUD you kill._
+
+NOTE: Monit is a great app to monitor and automatically restart the MUD in the event it crashes.  More instructions on configuring this soon.
