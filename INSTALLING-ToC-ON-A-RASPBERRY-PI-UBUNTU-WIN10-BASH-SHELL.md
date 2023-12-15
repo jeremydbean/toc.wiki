@@ -114,3 +114,7 @@ NOTE: Monit is a great app to monitor and automatically restart the MUD in the e
   `start program = "/home/toc/toc/startup.sh" as uid 1000` <br>
   `stop program = "/home/toc/toc_kill.sh" as uid 1000`<br>
   `if does not exist then restart`<br>
+<br>
+`sudo service monit restart` <br>
+`sudo monit -t`
+
