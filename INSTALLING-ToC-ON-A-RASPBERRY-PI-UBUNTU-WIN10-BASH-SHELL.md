@@ -104,7 +104,8 @@ cd area
 
 
 
-NOTE: Monit is a great app to monitor and automatically restart the MUD in the event it crashes.  More instructions on configuring this soon.
+### NOTE: 
+### Monit is a great app to monitor and automatically restart the MUD in the event it crashes.  More instructions on configuring this soon.
 
 `sudo apt-get install monit`<br>
 `sudo nano /etc/monit/conf.d/merc`<br>
