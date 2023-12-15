@@ -64,8 +64,7 @@ cd area
 
 * If you need to force kill the MUD,<br>
      Type:<br> 
-`         ps ux`
-<p>
+`ps ux` <p>
 
 **The MUD looks something like:**
 
