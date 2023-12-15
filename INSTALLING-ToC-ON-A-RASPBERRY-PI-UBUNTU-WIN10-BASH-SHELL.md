@@ -102,4 +102,15 @@ cd area
          `kill 1652`
      * _NOTE: The PID will be different each time, so be sure to ps ux to ensure it's the MUD you kill._
 
+
+
 NOTE: Monit is a great app to monitor and automatically restart the MUD in the event it crashes.  More instructions on configuring this soon.
+
+`sudo apt-get install monit`
+`sudo nano /etc/monit/conf.d/merc`
+
+`check process merc`
+  `matching "merc"`
+  `start program = "/home/toc/toc/startup.sh" as uid 1000`
+  `stop program = "/home/toc/toc_kill.sh" as uid 1000`
+  `if does not exist then restart`
