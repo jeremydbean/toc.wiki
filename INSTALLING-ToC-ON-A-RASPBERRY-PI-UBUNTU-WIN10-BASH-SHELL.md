@@ -124,9 +124,9 @@ cd area
 
 ### Better Version of Monit:
 
-`sudo apt-get install monit`<br>
+>       sudo apt-get install monit
+>       sudo nano /etc/monit/conf.d/merc
 <br>
-`sudo nano /etc/monit/conf.d/merc`<br>
 
 Type the following in the script that opens, and save:
 
@@ -137,14 +137,14 @@ Type the following in the script that opens, and save:
 
 After saving:
 
-`sudo monit reload` <br>
-`sudo monit validate` <br>
+>       sudo monit reload
+>       sudo monit validate
 
 
 ***
 ### Updating Github with changes (players, fixes, etc.)<br>
->       git commit -a <br>
->       git add * <br>
->       git push -u origin master <br>
+>       git commit -a
+>       git add *
+>       git push -u origin master
 
 
