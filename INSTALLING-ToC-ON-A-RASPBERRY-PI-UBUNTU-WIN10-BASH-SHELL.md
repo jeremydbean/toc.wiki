@@ -128,7 +128,7 @@ cd area
 <br>
 `sudo nano /etc/monit/conf.d/merc`<br>
 
-Type the following and save:
+Type the following in the script that opens, and save:
 
  check host localhost with address 127.0.0.1 <br>
     start program = "/bin/bash -c '/home/toc/startup.sh'" <br>
