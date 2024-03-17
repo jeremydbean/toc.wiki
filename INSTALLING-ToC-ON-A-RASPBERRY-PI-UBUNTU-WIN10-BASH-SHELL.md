@@ -112,13 +112,13 @@ NOTE: To both view the MUD log on the terminal, AND log to file, add the followi
 
 >       sudo apt-get install monit
 >       sudo nano /etc/monit/conf.d/merc
-<br>
 >       check process merc
 >       matching "merc"
 >       start program = "/home/toc/toc/startup.sh" as uid 1000
 >       stop program = "/home/toc/toc_kill.sh" as uid 1000
 >       if does not exist then restart
-<br>
+
+Then After saving, type:
 >       sudo service monit restart
 >       sudo monit -t       
 
