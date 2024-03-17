@@ -130,8 +130,8 @@ After saving:
 ***
 ### Updating Github with changes (players, fixes, etc.)<br>
 >       git add *
->       git push -u origin master
 >       git commit -a
+>       git push -u origin master
 
 ***
 
