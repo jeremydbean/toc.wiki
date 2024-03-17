@@ -129,10 +129,10 @@ After saving:
 
 ***
 ### Updating Github with changes (players, fixes, etc.)<br>
->       git show `_[Confirms files changed]_`
->       git add * `_[Adds all files changed]_`
->       git commit -a `_[Type change notes, save, close]_`
->       git push -u origin master `_[Enter username/[personal access token](https://github.com/settings/tokens)]_`
+>       git show > _[Confirms files changed]
+>       git add * >_[Adds all files changed]_
+>       git commit -a > _[Type change notes, save, close]_`
+>       git push -u origin master > _[Enter username/[personal access token](https://github.com/settings/tokens)]_`
 
 ***
 
