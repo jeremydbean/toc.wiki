@@ -143,8 +143,8 @@ After saving:
 
 ***
 ### Updating Github with changes (players, fixes, etc.)<br>
->       `git commit -a` <br>
->       `git add * ` <br>
->       `git push -u origin master` <br>
+>       git commit -a <br>
+>       git add * <br>
+>       git push -u origin master <br>
 
 
