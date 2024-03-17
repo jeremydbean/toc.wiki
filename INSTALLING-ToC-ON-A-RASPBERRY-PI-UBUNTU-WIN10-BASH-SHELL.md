@@ -136,6 +136,17 @@ After saving:
 
 ***
 
-OLD (no longer used) Monit Config: 
+OLD (no longer used) Monit Config: <br>
+>       sudo apt-get install monit
+>       sudo nano /etc/monit/conf.d/merc
+>       check process merc
+>       matching "merc"
+>       start program = "/home/toc/toc/startup.sh" as uid 1000
+>       stop program = "/home/toc/toc_kill.sh" as uid 1000
+>       if does not exist then restart
+
+Then After saving, type:
+>       sudo service monit restart
+>       sudo monit -t       
 
 
