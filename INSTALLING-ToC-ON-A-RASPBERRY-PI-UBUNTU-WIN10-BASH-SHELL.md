@@ -40,24 +40,24 @@ _Note: This is assuming you have the username toc as your login.  If not, change
 ### TESTING THE MUD:
 
 Open a new terminal window <br>
-`telnet localhost 9000`
+>       telnet localhost 9000
 
 
 
 ### WAYS TO MAKE MUD OPEN EASILY:
 
-`sudo nano ~/.bashrc`
-* Scroll all the way to the bottom, hit enter a couple times, and add the following line:
-`cd /home/pi/ToC/area`
-* Hit: Ctrl + X, Y, ENTER
+>       sudo nano ~/.bashrc
+<br> * Scroll all the way to the bottom, hit enter a couple times, and add the following line:
+>       cd /home/pi/ToC/area
+<br> * Hit: Ctrl + X, Y, ENTER
 
 * Every time you open a terminal window, you will be in the areas directory.
 Simply type **./merc 9000 &** (or, hit the "Up" key and it's usually the last command used), and hit ENTER.<p><p>
 
 NOTE: To both view the MUD log on the terminal, AND log to file, add the following command to the ~/.bashsrc file:
 
-cd area
-./merc 9000 2>&1 | tee -a ../log/logfile_$(date '+%Y-%m-%d-%H').txt
+>       cd area
+>       ./merc 9000 2>&1 | tee -a ../log/logfile_$(date '+%Y-%m-%d-%H').txt
 
 
 
@@ -67,7 +67,7 @@ cd area
 
 * If you need to force kill the MUD,<br>
      Type:<br> 
-`ps ux` <p>
+>       ps ux
 
 **The MUD looks something like:**
 
