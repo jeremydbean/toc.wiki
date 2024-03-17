@@ -132,11 +132,11 @@ NOTE: To both view the MUD log on the terminal, AND log to file, add the followi
 
 Type the following in the script that opens, and save:
 
->       `check host localhost with address 127.0.0.1 `<br>
->       `start program = "/bin/bash -c '/home/toc/startup.sh'" `<br>
->       `stop program = "/bin/bash -c '/home/toc/toc_kill.sh'" `<br>
->       `if failed port 9000 then exec "/bin/bash -c '/home/toc/startup.sh'" `<br>
-
+>       check host localhost with address 127.0.0.1
+>       start program = "/bin/bash -c '/home/toc/startup.sh'" 
+>       stop program = "/bin/bash -c '/home/toc/toc_kill.sh'"
+>       if failed port 9000 then exec "/bin/bash -c '/home/toc/startup.sh'" 
+<br>
 After saving:
 
 >       sudo monit reload
