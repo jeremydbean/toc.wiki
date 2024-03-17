@@ -120,7 +120,8 @@ cd area
 `sudo service monit restart` <br>
 `sudo monit -t`
 
-----------------------
+***
+
 ### Better Version of Monit:
 
 `sudo apt-get install monit`<br>
@@ -129,10 +130,10 @@ cd area
 
 Type the following and save:
 
-> check host localhost with address 127.0.0.1
->    start program = "/bin/bash -c '/home/toc/startup.sh'"
->    stop program = "/bin/bash -c '/home/toc/toc_kill.sh'"
->    if failed port 9000 then exec "/bin/bash -c '/home/toc/startup.sh'"
+` check host localhost with address 127.0.0.1`
+    `start program = "/bin/bash -c '/home/toc/startup.sh'"`
+    `stop program = "/bin/bash -c '/home/toc/toc_kill.sh'"`
+    `if failed port 9000 then exec "/bin/bash -c '/home/toc/startup.sh'"`
 
 After saving:
 
