@@ -3,35 +3,38 @@
 ### PRE-INSTALL APP REQUIREMENTS:
 
 Open terminal (Ctrl + Alt + T) and do the following: <br> <br>
-`sudo apt update` <br>
-`sudo apt upgrade /y` <br>
-`sudo apt-get update /y` <br>
-`sudo apt install csh build-essential telnet git lnav libcurl4-openssl-dev /y` <br>
+>       sudo apt update
+>       sudo apt upgrade /y
+>       sudo apt-get update
+>       sudo apt install csh build-essential telnet git lnav libcurl4-openssl-dev
+<br>
 
 ### COPYING OVER TOC FROM GITHUB:
 
 Open terminal<br> <br>
-`cd ~` <br>
-`sudo git clone http://www.github.com/jeremydbean/toc.git`<br>
-`cd toc`<br>
-`sudo git pull` <br>
+>       cd ~
+>       sudo git clone http://www.github.com/jeremydbean/toc.git
+>       cd toc
+>       sudo git pull
 
 
 
 ### STARTING THE MUD:
 _Note: This is assuming you have the username toc as your login.  If not, change the "toc:toc" in the command below to whatever your username is._
 
-`cd ~` <br>
-`sudo chown -R toc:toc toc` <br>
-`sudo chmod -R 755 toc` <br>
-`cd toc` <br>
-`cd src` <br>
-`rm *.o` <br>
-`make` <br>
-`cp merc ../area` <br>
-`cd ../area` <br>
-`./merc 9000 &` <br>
-   - NOTE: Don't forget the  **&** at the end of the command above, or the MUD will shut down if you log off!  If it still closes out when you log off/disconnect from the host - try using `nohup ./merc 9000 &`<p><p>
+>       cd ~
+>       sudo chown -R toc:toc toc
+>       sudo chmod -R 755 toc
+>       cd toc
+>       cd src
+>       rm *.o
+>       make
+>       cp merc ../area
+>       cd ../area
+>       ./merc 9000 &
+   
+
+<br>- NOTE: Don't forget the  **&** at the end of the command above, or the MUD will shut down if you log off!  If it still closes out when you log off/disconnect from the host - try using `nohup ./merc 9000 &`<p><p>
 
 
 ### TESTING THE MUD:
