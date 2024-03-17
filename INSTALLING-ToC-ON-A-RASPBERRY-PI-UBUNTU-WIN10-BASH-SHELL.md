@@ -129,6 +129,7 @@ After saving:
 
 ***
 ### Updating Github with changes (players, fixes, etc.)<br>
+>       git show
 >       git add *
 >       git commit -a
 >       git push -u origin master
