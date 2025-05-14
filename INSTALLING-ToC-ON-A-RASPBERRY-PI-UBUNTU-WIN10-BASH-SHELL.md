@@ -1,4 +1,4 @@
-**NOTE: HIGHLY recommend using Ubuntu 18.04 LTS - it seems to be the build that works the best for this.**
+**NOTE: HIGHLY recommend using Ubuntu 18.04 LTS - it seems to be the build that works the best for this.  For more modern Ubuntu, check out tocGPT - https://github.com/jeremydbean/tocGPT**
 
 ### PRE-INSTALL APP REQUIREMENTS:
 
